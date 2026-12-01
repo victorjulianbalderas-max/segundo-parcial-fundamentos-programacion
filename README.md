@@ -1,4 +1,4 @@
-# Segundo Parcial – Fundamentos de Programación (2026-3)
+# Segundo Parcial – Fundamentos de Programación 
 
 Programas en **Java consola** para el Parcial 2.
 
